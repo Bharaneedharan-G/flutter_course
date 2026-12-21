@@ -8,14 +8,23 @@ void main() {
       title:Text("calculator",style:TextStyle(color: Colors.red),),
       backgroundColor: Colors.blue
       ),
-      body:Container(  
-       
+      body:Center(
+      child: Container( 
         color: Colors.red,
-        child: Center( 
-// width: 100,
-//         height: 100,        
-        child: Text("Hi"),
+        width: 200,
+        height: 200, 
+        alignment: Alignment.center,
+       decoration:BoxDecoration(
+         borderRadius:BorderRadius.circular(20),),
+         child :Container(
+          width: 100,
+          height: 100,
+          color: Colors.white,
+          child: Center(
+            child: Text("hello"),
+          ),
+        ))
       ))),
-      ));
+      );
 }
 
